@@ -1,0 +1,377 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
+  <title>YewRoot Cultivation Lab | Privacy Policy – Violet Keepers’ Pledge</title>
+  <meta name="description" content="YewRoot Lab privacy policy: how we protect your botanical data, email correspondence, and respect your digital roots. No data commodification — ever.">
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      background: linear-gradient(145deg, #f8f0ff 0%, #e9d9ff 100%);
+      font-family: 'Segoe UI', 'Quicksand', system-ui, -apple-system, 'Poppins', 'Roboto', sans-serif;
+      color: #2d1b3c;
+      scroll-behavior: smooth;
+    }
+
+    :root {
+      --purple-dark: #4a2c6d;
+      --purple-medium: #7b4b9e;
+      --purple-soft: #b28cd9;
+      --purple-lavender: #d9c8f2;
+      --purple-glow: #c3a2e6;
+      --gold-accent: #e6c87a;
+      --text-dark: #2e1a3b;
+    }
+
+    header {
+      background: rgba(46, 26, 59, 0.92);
+      backdrop-filter: blur(12px);
+      padding: 1.2rem 2rem;
+      position: sticky;
+      top: 0;
+      z-index: 100;
+      box-shadow: 0 8px 24px rgba(0,0,0,0.1);
+      border-bottom: 2px solid var(--purple-soft);
+    }
+
+    .nav-container {
+      max-width: 1400px;
+      margin: 0 auto;
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: center;
+      gap: 1rem;
+    }
+
+    .logo h1 {
+      font-size: 1.9rem;
+      font-weight: 700;
+      background: linear-gradient(135deg, #f1e4ff, #dabfff);
+      -webkit-background-clip: text;
+      background-clip: text;
+      color: transparent;
+      letter-spacing: -0.3px;
+    }
+    .logo p {
+      color: var(--purple-lavender);
+      font-size: 0.8rem;
+      font-weight: 500;
+    }
+
+    .nav-links {
+      display: flex;
+      gap: 2rem;
+      flex-wrap: wrap;
+      list-style: none;
+    }
+    .nav-links a {
+      color: #f3eaff;
+      text-decoration: none;
+      font-weight: 600;
+      transition: 0.2s;
+      border-bottom: 2px solid transparent;
+    }
+    .nav-links a:hover {
+      border-bottom-color: var(--gold-accent);
+      color: #ffefb9;
+    }
+
+    .container {
+      max-width: 1280px;
+      margin: 0 auto;
+      padding: 2rem 1.5rem;
+    }
+
+    /* hero + policy card style */
+    .privacy-hero {
+      background: radial-gradient(circle at 10% 30%, rgba(122, 68, 168, 0.2), rgba(75, 40, 109, 0.1));
+      border-radius: 3rem;
+      padding: 2rem 2rem;
+      margin-bottom: 2rem;
+      text-align: center;
+      border: 1px solid rgba(180, 130, 220, 0.5);
+    }
+    .privacy-hero h2 {
+      font-size: 2.6rem;
+      background: linear-gradient(125deg, #5c318c, #bc93f0);
+      -webkit-background-clip: text;
+      background-clip: text;
+      color: transparent;
+      margin-bottom: 0.8rem;
+    }
+    .privacy-hero p {
+      max-width: 760px;
+      margin: 0 auto;
+      font-size: 1.1rem;
+      color: #3c2a4b;
+    }
+
+    .policy-card {
+      background: rgba(255, 248, 255, 0.92);
+      backdrop-filter: blur(3px);
+      border-radius: 2rem;
+      padding: 2.2rem 2.5rem;
+      box-shadow: 0 20px 35px rgba(82, 45, 112, 0.12);
+      border: 1px solid var(--purple-soft);
+      margin-bottom: 2rem;
+    }
+
+    .policy-card h3 {
+      font-size: 1.8rem;
+      color: var(--purple-dark);
+      margin: 1.5rem 0 0.8rem 0;
+      border-left: 5px solid var(--purple-medium);
+      padding-left: 1rem;
+    }
+    .policy-card h3:first-of-type {
+      margin-top: 0;
+    }
+    .policy-card h4 {
+      font-size: 1.3rem;
+      color: #5a367c;
+      margin: 1.2rem 0 0.5rem;
+      font-weight: 600;
+    }
+    .policy-card p {
+      margin-bottom: 1rem;
+      line-height: 1.55;
+      color: #2f1e42;
+    }
+    .policy-card ul, .policy-card ol {
+      margin: 0.8rem 0 1.2rem 1.8rem;
+      color: #2f1e42;
+      line-height: 1.5;
+    }
+    .policy-card li {
+      margin: 0.5rem 0;
+    }
+    .highlight-purple {
+      background: #ede4ff;
+      padding: 0.2rem 0.4rem;
+      border-radius: 12px;
+      font-weight: 500;
+      color: #4a2c6d;
+    }
+    .last-updated {
+      font-style: italic;
+      background: #f2ebfc;
+      display: inline-block;
+      padding: 0.3rem 1rem;
+      border-radius: 40px;
+      font-size: 0.8rem;
+      margin-bottom: 1rem;
+    }
+    .signature-block {
+      margin-top: 2rem;
+      padding-top: 1rem;
+      border-top: 2px dashed #c7b0e6;
+      text-align: center;
+      font-size: 0.9rem;
+    }
+
+    footer {
+      background: #251b30;
+      color: #d8caf5;
+      padding: 2rem 1.5rem 1.8rem;
+      margin-top: 2rem;
+      border-top: 6px solid #9a6dc8;
+    }
+    .footer-inner {
+      max-width: 1280px;
+      margin: 0 auto;
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: center;
+      gap: 1.5rem;
+    }
+    .footer-address {
+      font-style: normal;
+      line-height: 1.5;
+    }
+    .footer-address strong {
+      color: #e9ceff;
+    }
+    .footer-copy {
+      text-align: center;
+      font-size: 0.85rem;
+      margin-top: 1.2rem;
+      opacity: 0.7;
+    }
+
+    @media (max-width: 680px) {
+      .policy-card {
+        padding: 1.5rem;
+      }
+      .privacy-hero h2 {
+        font-size: 1.8rem;
+      }
+    }
+  </style>
+</head>
+<body>
+<header>
+  <div class="nav-container">
+    <div class="logo">
+      <h1>🌿 YewRoot Cultivation Lab</h1>
+      <p>purple synergy · botanic alchemy</p>
+    </div>
+    <ul class="nav-links">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="about.html">About</a></li>
+      <li><a href="contact.html">Contact</a></li>
+      <li><a href="terms.html">Terms Of Privacy</a></li>
+      <li><a href="privacy.html">Privacy Policy</a></li>
+      <li><a href="cookies.html">Cookies Policy</a></li>
+    </ul>
+  </div>
+</header>
+
+<main class="container">
+  <div class="privacy-hero">
+    <h2>🔮 privacy of the violet root 🔮</h2>
+    <p>Your data is sacred, like an heirloom seed. YewRoot Cultivation Lab honors confidentiality, minimal collection, and absolute transparency. This policy explains how we tend your digital footprints with the same care we give to endangered purple perennials.</p>
+  </div>
+
+  <div class="policy-card">
+    <div class="last-updated">🌸 Last revised: April 24, 2026 — Equinox edition</div>
+    
+    <h3>1. information we gather (soil we touch)</h3>
+    <p>When you interact with YewRoot Lab — whether by contacting us via the <strong>mycelial contact form</strong>, signing up for lab tour notifications, or requesting purple seed archives — we may collect the following minimal data:</p>
+    <ul>
+      <li><span class="highlight-purple">Identity data:</span> your name, garden alias, email address, and any details you voluntarily share in messages (e.g., botanical interests or cultivation queries).</li>
+      <li><span class="highlight-purple">Correspondence metadata:</span> timestamps of inquiries and optional category selections (cultivation wisdom, seed requests, workshop bookings).</li>
+      <li><span class="highlight-purple">Technical basics:</span> anonymized server logs (IP addresses are never stored in active databases — only ephemeral security checks). No tracking pixels or third-party analytics scripts are planted on our pages.</li>
+    </ul>
+    <p><strong>🌱 We do NOT collect:</strong> sensitive financial information (we never process payments directly on this site), precise geolocation, browsing history across other websites, or any personally identifiable information beyond what you explicitly provide.</p>
+
+    <h3>2. how we cultivate your data (roots & purpose)</h3>
+    <p>Every piece of information you share serves a clear, botanical purpose — like watering a specific pot. We use your data only for:</p>
+    <ul>
+      <li>💌 <strong>Responding to inquiries:</strong> Our violet archivists and master gardeners reply to messages sent via the contact form, including cultivation support, lab tour arrangements, and seed library requests.</li>
+      <li>📅 <strong>Event & tour coordination:</strong> If you book a lab immersion or ask for workshop details, we may use your email to send confirmations and safety guidelines (only with explicit consent).</li>
+      <li>🌙 <strong>Occasional violet wisdom dispatches:</strong> When you opt-in (via checkbox or submission note), we may send seasonal newsletters about anthocyanin research, purple plant festivals, or new accession releases. <strong>You can unsubscribe instantly</strong> with a single click — every email includes an “opt-out of moonlight letters” link.</li>
+      <li>🧪 <strong>Internal research & lab improvements:</strong> anonymized aggregation of common questions helps us improve our botanical FAQ and develop better purple strain guides. No individual data is ever sold or shared.</li>
+    </ul>
+    <p>Your information is never used for automated decision-making or profiling. We believe in human-scale horticulture.</p>
+
+    <h3>3. where your data resides (sacred grove servers)</h3>
+    <p>All contact form submissions and correspondence are stored in a <span class="highlight-purple">secure, encrypted database</span> hosted within the EU region (Frankfurt, Germany) — ensuring GDPR-aligned protection. Our email processing uses encrypted channels (TLS 1.3). Physical access is restricted to key members of the YewRoot Lab’s “Root Security Council.” Backups are encrypted and rotated every 30 days.</p>
+    <p>We do not use third-party CRMs or external marketing platforms unless explicit permission is given for newsletter services (at that time, we’ll name the provider and offer full transparency). Currently, all data remains within our private, lab-managed infrastructure.</p>
+
+    <h3>4. data retention (seed dormancy periods)</h3>
+    <p>We retain your personal data only as long as necessary to fulfill the purposes outlined above, plus a reasonable archival window for legal or horticultural record-keeping:</p>
+    <ul>
+      <li><strong>Inquiries & conversations:</strong> up to 3 years after last interaction, unless you request erasure earlier.</li>
+      <li><strong>Newsletter subscribers:</strong> until you unsubscribe; after unsubscription, your email is anonymized within 30 days.</li>
+      <li><strong>Tour registration details:</strong> deleted 12 months after the attended event, unless you request us to keep your preferences for future lab bookings.</li>
+    </ul>
+    <p>You may ask us to delete your data at any time by emailing <strong>data-steward@yewrootlab.com</strong>. We will comply within 30 days, unless legal retention obligations apply.</p>
+
+    <h3>5. your rights (the gardener’s sovereignty)</h3>
+    <p>As a member of our botanical community, you hold the following rights — rooted in both GDPR and CCPA spirit:</p>
+    <ul>
+      <li><strong>🔍 Right to access:</strong> Request a copy of all personal data we hold about you.</li>
+      <li><strong>✏️ Right to rectification:</strong> Correct any inaccurate or incomplete information.</li>
+      <li><strong>🗑️ Right to erasure (“right to be forgotten”):</strong> Ask us to delete your data, subject to limited exceptions.</li>
+      <li><strong>🚫 Right to restrict processing:</strong> Limit how we use your data while we verify compliance.</li>
+      <li><strong>📤 Right to data portability:</strong> Receive your data in a structured, machine-readable format.</li>
+      <li><strong>❌ Right to object:</strong> Opt-out of newsletters or non-essential processing at any time.</li>
+    </ul>
+    <p>To exercise any right, please contact our <strong>Data Steward</strong> via <a href="mailto:privacy@yewrootlab.com" style="color:#6b3f99;">privacy@yewrootlab.com</a> or postal address: 372 Purple Sage Avenue, Violet Grove District, Harmony Valley, HV 78012. We never charge a fee for legitimate requests, but we may ask for identity verification to protect your privacy.</p>
+
+    <h3>6. cookies & invisible technology (we barely use any)</h3>
+    <p>YewRoot Lab’s website is intentionally <strong>low-cookie and tracker-free</strong>. We do not use Google Analytics, Facebook pixels, or any adtech scripts. The only technical storage we use falls under “strictly necessary” category:</p>
+    <ul>
+      <li>🪴 <strong>Session identification:</strong> if you fill out a form, a temporary session cookie may be set to prevent spam or to remember your scroll progress — it expires when you close your browser.</li>
+      <li>🌙 <strong>No persistent tracking:</strong> no cross-site identifiers, no fingerprinting, no “accept all” banners because we serve zero third-party tracking cookies.</li>
+    </ul>
+    <p>For more details, please review our separate <a href="cookies.html" style="color:#6b3f99;">Cookies Policy</a>. You can browse all our pages without ever consenting to any non-functional cookies. We believe in radical digital minimalism.</p>
+
+    <h3>7. children’s privacy (seedling guardianship)</h3>
+    <p>Our website and botanical content are intended for general audiences, but we do not knowingly collect personal information from individuals under the age of 16. If you are a parent or guardian and believe your child has provided us with information, contact us immediately. We will delete such data promptly. YewRoot Lab encourages supervision of children’s online botanical exploration.</p>
+
+    <h3>8. third-party links (roots beyond our garden)</h3>
+    <p>Occasionally, our site may link to external resources — trusted botanical journals, purple plant databases, or partner conservation projects. Please note that once you leave yewrootlab.com, this privacy policy no longer applies. We encourage you to read the privacy policies of any external sites, as we cannot protect your data there.</p>
+
+    <h3>9. data security (violet shield protocols)</h3>
+    <p>We implement strong technical and organizational measures to safeguard your data:</p>
+    <ul>
+      <li>End-to-end encryption for all form submissions (HTTPS with HSTS preload).</li>
+      <li>Database encryption at rest (AES-256).</li>
+      <li>Regular security audits, access logging, and role-based restrictions for lab personnel.</li>
+      <li>Employee training: every member of YewRoot signs a strict data confidentiality pledge.</li>
+    </ul>
+    <p>In the unlikely event of a data breach, we will notify affected individuals and supervisory authorities within 72 hours, as required by applicable law.</p>
+
+    <h3>10. international data transfers (transatlantic seed exchange)</h3>
+    <p>If you reside outside the EU or US, your information may be transferred to and processed in countries where our lab infrastructure resides (Germany / United States). We ensure that any such transfer is governed by Standard Contractual Clauses (SCCs) and equivalent safeguards. Whatever the geography, your data remains under the protection of this privacy policy.</p>
+
+    <h3>11. changes to this policy (seasonal amendments)</h3>
+    <p>We may update this privacy policy from time to time to reflect changes in our practices or legal requirements. The “Last revised” date at the top of this page indicates when the latest version took effect. If we make material changes, we will provide prominent notice on our website (e.g., via a site banner or email to subscribed users). Your continued engagement after the update constitutes acceptance of the revised policy.</p>
+
+    <h3>12. contact the data steward (the protector of roots)</h3>
+    <p>For any privacy-related questions, requests, or if you simply wish to know more about how we nurture your data, please reach out to:</p>
+    <p style="background:#f0e9fc; padding:1rem; border-radius: 24px; margin: 1rem 0;">
+      📬 <strong>Data Steward – YewRoot Cultivation Lab</strong><br>
+      ✉️ <a href="mailto:privacy@yewrootlab.com" style="color:#6b3f99;">privacy@yewrootlab.com</a><br>
+      📮 372 Purple Sage Avenue, Violet Grove District, Harmony Valley, HV 78012 – Botanical Research Campus<br>
+      🌸 Phone: <a href="tel:+18007949668" style="color:#6b3f99;">+1 (800) 794-9668</a> (ask for Privacy Rootkeeper)
+    </p>
+    
+    <div class="signature-block">
+      🌱 <strong>Violet Keepers’ Pledge:</strong> Your data will never be sold, rented, traded, or exploited. Like a rare purple orchid, we treat your trust with reverence and protection. <br>
+      — Master Codex of YewRoot Lab
+    </div>
+  </div>
+
+  <!-- additional info about regulatory compliance -->
+  <div style="background: #e9defa80; border-radius: 2rem; padding: 1.4rem 2rem; margin-top: 0.5rem; text-align: center;">
+    <p style="font-size:0.9rem;">⚖️ <strong>Regulatory clarity:</strong> YewRoot Lab complies with GDPR (EU), CPRA (California), and LGPD (Brazil) principles. If you believe your privacy rights have not been respected, you have the right to lodge a complaint with your local supervisory authority. We would appreciate the chance to address your concerns first.</p>
+  </div>
+</main>
+
+<footer>
+  <div class="footer-inner">
+    <div class="footer-address">
+      <strong>📍 YewRoot Cultivation Lab</strong><br>
+      372 Purple Sage Avenue, Violet Grove District,<br>
+      Harmony Valley, HV 78012 – Botanical Research Campus
+    </div>
+    <div class="footer-contact">
+      <strong>📞 +1 (800) 794-9668</strong><br>
+      ✉️ hello@yewrootlab.com<br>
+      🕊️ Mon–Sat: 9am–6pm (Lab tours by appointment)
+    </div>
+  </div>
+  <div class="footer-copy">
+    © 2026 YewRoot Cultivation Lab — anthocyanin archives | cultivating purple tomorrow
+  </div>
+</footer>
+
+<script>
+  // optional smooth behavior: just for interactive comfort, no tracking.
+  document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+    anchor.addEventListener('click', function(e) {
+      const href = this.getAttribute('href');
+      if(href !== "#" && href !== "" && href !== "#!"){
+        try {
+          const target = document.querySelector(href);
+          if(target) {
+            e.preventDefault();
+            target.scrollIntoView({ behavior: 'smooth' });
+          }
+        } catch(err) {}
+      }
+    });
+  });
+</script>
+</body>
+</html>

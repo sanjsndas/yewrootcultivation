@@ -1,0 +1,361 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
+  <title>YewRoot Cultivation Lab | Cookies Policy – Violet Keepers’ Pledge</title>
+  <meta name="description" content="YewRoot Lab cookies policy: minimalist, no tracking, only essential cookies. We respect your digital autonomy and never plant hidden trackers.">
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      background: linear-gradient(145deg, #f8f0ff 0%, #e9d9ff 100%);
+      font-family: 'Segoe UI', 'Quicksand', system-ui, -apple-system, 'Poppins', 'Roboto', sans-serif;
+      color: #2d1b3c;
+      scroll-behavior: smooth;
+    }
+
+    :root {
+      --purple-dark: #4a2c6d;
+      --purple-medium: #7b4b9e;
+      --purple-soft: #b28cd9;
+      --purple-lavender: #d9c8f2;
+      --purple-glow: #c3a2e6;
+      --gold-accent: #e6c87a;
+      --text-dark: #2e1a3b;
+    }
+
+    header {
+      background: rgba(46, 26, 59, 0.92);
+      backdrop-filter: blur(12px);
+      padding: 1.2rem 2rem;
+      position: sticky;
+      top: 0;
+      z-index: 100;
+      box-shadow: 0 8px 24px rgba(0,0,0,0.1);
+      border-bottom: 2px solid var(--purple-soft);
+    }
+
+    .nav-container {
+      max-width: 1400px;
+      margin: 0 auto;
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: center;
+      gap: 1rem;
+    }
+
+    .logo h1 {
+      font-size: 1.9rem;
+      font-weight: 700;
+      background: linear-gradient(135deg, #f1e4ff, #dabfff);
+      -webkit-background-clip: text;
+      background-clip: text;
+      color: transparent;
+      letter-spacing: -0.3px;
+    }
+    .logo p {
+      color: var(--purple-lavender);
+      font-size: 0.8rem;
+      font-weight: 500;
+    }
+
+    .nav-links {
+      display: flex;
+      gap: 2rem;
+      flex-wrap: wrap;
+      list-style: none;
+    }
+    .nav-links a {
+      color: #f3eaff;
+      text-decoration: none;
+      font-weight: 600;
+      transition: 0.2s;
+      border-bottom: 2px solid transparent;
+    }
+    .nav-links a:hover {
+      border-bottom-color: var(--gold-accent);
+      color: #ffefb9;
+    }
+
+    .container {
+      max-width: 1280px;
+      margin: 0 auto;
+      padding: 2rem 1.5rem;
+    }
+
+    .privacy-hero {
+      background: radial-gradient(circle at 10% 30%, rgba(122, 68, 168, 0.2), rgba(75, 40, 109, 0.1));
+      border-radius: 3rem;
+      padding: 2rem 2rem;
+      margin-bottom: 2rem;
+      text-align: center;
+      border: 1px solid rgba(180, 130, 220, 0.5);
+    }
+    .privacy-hero h2 {
+      font-size: 2.6rem;
+      background: linear-gradient(125deg, #5c318c, #bc93f0);
+      -webkit-background-clip: text;
+      background-clip: text;
+      color: transparent;
+      margin-bottom: 0.8rem;
+    }
+    .privacy-hero p {
+      max-width: 760px;
+      margin: 0 auto;
+      font-size: 1.1rem;
+      color: #3c2a4b;
+    }
+
+    .policy-card {
+      background: rgba(255, 248, 255, 0.92);
+      backdrop-filter: blur(3px);
+      border-radius: 2rem;
+      padding: 2.2rem 2.5rem;
+      box-shadow: 0 20px 35px rgba(82, 45, 112, 0.12);
+      border: 1px solid var(--purple-soft);
+      margin-bottom: 2rem;
+    }
+
+    .policy-card h3 {
+      font-size: 1.8rem;
+      color: var(--purple-dark);
+      margin: 1.5rem 0 0.8rem 0;
+      border-left: 5px solid var(--purple-medium);
+      padding-left: 1rem;
+    }
+    .policy-card h3:first-of-type {
+      margin-top: 0;
+    }
+    .policy-card h4 {
+      font-size: 1.3rem;
+      color: #5a367c;
+      margin: 1.2rem 0 0.5rem;
+      font-weight: 600;
+    }
+    .policy-card p {
+      margin-bottom: 1rem;
+      line-height: 1.55;
+      color: #2f1e42;
+    }
+    .policy-card ul, .policy-card ol {
+      margin: 0.8rem 0 1.2rem 1.8rem;
+      color: #2f1e42;
+      line-height: 1.5;
+    }
+    .policy-card li {
+      margin: 0.5rem 0;
+    }
+    .highlight-purple {
+      background: #ede4ff;
+      padding: 0.2rem 0.4rem;
+      border-radius: 12px;
+      font-weight: 500;
+      color: #4a2c6d;
+    }
+    .last-updated {
+      font-style: italic;
+      background: #f2ebfc;
+      display: inline-block;
+      padding: 0.3rem 1rem;
+      border-radius: 40px;
+      font-size: 0.8rem;
+      margin-bottom: 1rem;
+    }
+    .signature-block {
+      margin-top: 2rem;
+      padding-top: 1rem;
+      border-top: 2px dashed #c7b0e6;
+      text-align: center;
+      font-size: 0.9rem;
+    }
+    .cookie-badge {
+      background: #e5d9f5;
+      border-radius: 60px;
+      padding: 0.7rem 1.2rem;
+      display: inline-flex;
+      align-items: center;
+      gap: 0.8rem;
+      margin-bottom: 1.2rem;
+      font-weight: 500;
+    }
+
+    footer {
+      background: #251b30;
+      color: #d8caf5;
+      padding: 2rem 1.5rem 1.8rem;
+      margin-top: 2rem;
+      border-top: 6px solid #9a6dc8;
+    }
+    .footer-inner {
+      max-width: 1280px;
+      margin: 0 auto;
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: center;
+      gap: 1.5rem;
+    }
+    .footer-address {
+      font-style: normal;
+      line-height: 1.5;
+    }
+    .footer-address strong {
+      color: #e9ceff;
+    }
+    .footer-copy {
+      text-align: center;
+      font-size: 0.85rem;
+      margin-top: 1.2rem;
+      opacity: 0.7;
+    }
+
+    @media (max-width: 680px) {
+      .policy-card {
+        padding: 1.5rem;
+      }
+      .privacy-hero h2 {
+        font-size: 1.8rem;
+      }
+    }
+  </style>
+</head>
+<body>
+<header>
+  <div class="nav-container">
+    <div class="logo">
+      <h1>🌿 YewRoot Cultivation Lab</h1>
+      <p>purple synergy · botanic alchemy</p>
+    </div>
+    <ul class="nav-links">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="about.html">About</a></li>
+      <li><a href="contact.html">Contact</a></li>
+      <li><a href="terms.html">Terms Of Privacy</a></li>
+      <li><a href="privacy.html">Privacy Policy</a></li>
+      <li><a href="cookies.html">Cookies Policy</a></li>
+    </ul>
+  </div>
+</header>
+
+<main class="container">
+  <div class="privacy-hero">
+    <h2>🍪 the sacred crumb · cookie ethos</h2>
+    <p>At YewRoot Cultivation Lab, we cultivate digital minimalism like a rare orchid. No tracking cookies, no analytics spies, no behavioral profiling — only the tiniest, essential crumbs to help your visit bloom smoothly. Read our radical cookie pledge below.</p>
+  </div>
+
+  <div class="policy-card">
+    <div class="last-updated">🌙 Last revised: April 24, 2026 — Moonflower revision</div>
+    <div class="cookie-badge">
+      <span>🍪✨</span> <span>Zero third-party cookies • Zero tracking pixels • Pure respect</span>
+    </div>
+    
+    <h3>1. what are cookies? (tiny botanical vessels)</h3>
+    <p>Cookies are small text files that websites store on your device to remember basic information. Think of them as miniature seed packets — they can carry essential nutrients for functionality, or they can be overused to track your journey across the web. <strong>At YewRoot Lab, we reject the overuse paradigm.</strong> We only use cookies when absolutely necessary for your experience, and never for surveillance or advertising.</p>
+
+    <h3>2. our cookie inventory — the only ones that exist here</h3>
+    <p>Because we honor the Violet Keepers’ Pledge, our website deploys <span class="highlight-purple">strictly necessary cookies only</span>. These cannot be disabled without breaking core interactive features:</p>
+    <ul>
+      <li><strong>🍃 session_key (essential):</strong> A temporary, randomly generated session identifier that lasts for the duration of your visit. It helps the contact form and server remember your submission state to prevent duplicate submissions and CSRF attacks. This cookie expires immediately when you close your browser (session cookie). No personal data is stored inside it.</li>
+      <li><strong>📜 form_scroll_pref (optional but essential for usability):</strong> If you’re filling out a longer botanical inquiry, this tiny, non-unique preference remembers your scroll position within a form page. It disappears after 24 hours. It contains only a numeric value — never an identifier.</li>
+      <li><strong>🌙 consent_shown (functional):</strong> A lightweight flag that remembers you’ve seen our cookie information notice (if one appears), so we don’t interrupt you on every page reload. Expires after 30 days. No cross-site tracking.</li>
+    </ul>
+    <p><span class="highlight-purple">We do NOT use:</span> Google Analytics, Facebook Pixel, any kind of advertising cookies, fingerprinting scripts, localStorage tracking, or persistent identifiers across sessions. We never sell or share any cookie-derived data — because we don’t collect meaningful data via cookies at all.</p>
+
+    <h3>3. consent & control — you remain the head gardener</h3>
+    <p>Because we never use non-essential or marketing cookies, we do not display intrusive “cookie consent banners” that force you to click “accept all” or navigate complicated settings. However, you are always in control:</p>
+    <ul>
+      <li>🔧 <strong>Browser settings:</strong> You can block or delete all cookies — including our necessary ones — through your browser preferences. Please note that blocking essential session cookies may cause contact forms or certain interactive elements to behave unexpectedly (e.g., you might receive error messages when submitting a message).</li>
+      <li>🧹 <strong>Manual deletion:</strong> You can delete cookies stored by yewrootlab.com at any time via your browser’s “clear browsing data” tool (select “cookies and other site data”). We respect your autonomy completely.</li>
+      <li>⚡ <strong>Do Not Track:</strong> Our website honors the “Do Not Track” (DNT) browser setting if enabled. We interpret DNT as a signal to further minimize even the functional session lifespan (though we already collect nothing).</li>
+    </ul>
+    <p>No consent pop-ups, no dark patterns. Transparency is our soil.</p>
+
+    <h3>4. third-party cookies? zero. none. never.</h3>
+    <p>YewRoot Lab does <strong>not</strong> embed any external scripts that set cookies — no YouTube videos, no embedded tweets, no Google Maps, no external font hosts generating tracking cookies. If we ever link to an external botanical resource (e.g., a conservation study), that website may set its own cookies once you leave our domain. However, we have no control over those, and we encourage you to review their privacy policies. But while you’re within yewrootlab.com, no third-party gets cookie access.</p>
+
+    <h3>5. local storage and similar technologies — also unused</h3>
+    <p>We do not use HTML5 local storage, IndexedDB, or any other client-side storage mechanisms to track you or retain identifiable information. No Flash cookies (ever), no ETag tracking, no supercookies. Our digital philosophy mirrors our horticulture: clean, organic, and free from manipulative additives.</p>
+
+    <h3>6. why we keep our cookie jar almost empty</h3>
+    <p>The internet has normalized invasive tracking. At YewRoot Cultivation Lab, we believe that visiting a website should be like walking through a peaceful botanical garden — no one should follow you with a clipboard documenting your every glance. Our radical minimalism means:</p>
+    <ul>
+      <li>✔️ No behavioral profiling for ads — we have no ads.</li>
+      <li>✔️ No cross-site tracking — we don’t recognize you across different websites.</li>
+      <li>✔️ No analytics dashboards full of your private visits — we prefer to interact with you directly via email or contact forms, with explicit consent.</li>
+      <li>✔️ No “share with partners” clause — we have no partners hungry for your data.</li>
+    </ul>
+    <p>What little we do with cookies is solely to protect your submissions from spam and to offer a stable, friendly experience.</p>
+
+    <h3>7. children & cookies (seedling protection)</h3>
+    <p>Our low-cookie environment naturally protects the privacy of young visitors. We do not knowingly collect or store any persistent data from individuals under 16 via cookies. The session cookie simply facilitates form functionality and contains no personal information. For more details on how we treat minors’ data, please refer to our <a href="privacy.html" style="color:#6b3f99;">Privacy Policy — Seedling Guardianship section</a>.</p>
+
+    <h3>8. updates to our cookies policy (seasonal clarity)</h3>
+    <p>From time to time, we may modify this Cookies Policy to reflect changes in technology, law, or our operational practices. The “Last revised” date at the top always indicates the latest version. If we ever decide to introduce a new type of cookie (which is extremely unlikely given our principles), we will inform you via a clear notice on our homepage and update this policy at least 30 days in advance, seeking your affirmative consent if required by law. You can always contact us to ask questions about any cookie-related modification.</p>
+
+    <h3>9. managing cookies across different browsers</h3>
+    <p>Below are general links to instructions for deleting or controlling cookies in popular browsers (for your convenience, no tracking scripts are embedded):</p>
+    <ul>
+      <li><a href="https://support.google.com/chrome/answer/95647" target="_blank" rel="noopener noreferrer" style="color:#6b3f99;">Google Chrome</a></li>
+      <li><a href="https://support.mozilla.org/en-US/kb/clear-cookies-and-site-data-firefox" target="_blank" rel="noopener noreferrer" style="color:#6b3f99;">Mozilla Firefox</a></li>
+      <li><a href="https://support.apple.com/guide/safari/manage-cookies-and-website-data-sfri11471/mac" target="_blank" rel="noopener noreferrer" style="color:#6b3f99;">Safari</a></li>
+      <li><a href="https://support.microsoft.com/en-us/microsoft-edge/delete-cookies-in-microsoft-edge-63947406-40ac-c3b8-1b0a-4533e02a9883" target="_blank" rel="noopener noreferrer" style="color:#6b3f99;">Microsoft Edge</a></li>
+    </ul>
+    <p>If you disable all cookies, you may still browse most of our informational content (blog articles, purple plant archives, lab philosophy), but certain interactive features like the contact form might not work correctly. In that case, you are always welcome to reach us directly via email: <strong>hello@yewrootlab.com</strong> — we love handwritten (digital) letters.</p>
+
+    <h3>10. the violet keepers’ pledge on cookies</h3>
+    <p>Let us state clearly, without legalese fog: <strong>We will never use cookies to track your behavior across the web, nor will we ever sell any information derived from cookies to advertisers or data brokers.</strong> The only "crumbs" we leave are strictly functional and ephemeral. Your visit is your own — as private as a secluded greenhouse where rare purple blooms grow undisturbed.</p>
+    
+    <div class="signature-block">
+      🍃 <strong>Transparency Root Note:</strong> If any developer, security researcher, or curious visitor wants to inspect our cookie usage, we openly welcome you to use browser developer tools. What you will find: no hidden surprises, no fingerprinting, just minimal essentials. <br>
+      — The Digital Botany Guild, YewRoot Lab
+    </div>
+  </div>
+
+  <!-- additional short summary: comparison with similar policies or FAQ style -->
+  <div style="background: #e9defa80; border-radius: 2rem; padding: 1.4rem 2rem; margin-top: 0.5rem;">
+    <h4 style="color:#4a2c6d; margin-bottom:0.5rem;">🍪 Cookie FAQ — violet insights</h4>
+    <p><strong>Does YewRoot Lab use cookies for retargeting ads?</strong> No — we never run advertising campaigns, so retargeting is meaningless to us.</p>
+    <p><strong>Do I need to accept cookies to use the site? </strong> You don't need to “accept” anything; our essential cookies are automatically set for functionality. However, you can block them via browser tools, though some forms may break.</p>
+    <p><strong>What about Google Fonts or external CDN cookies?</strong> We self-host all assets (fonts, CSS, icons). No external resources that set cookies are loaded from third-party domains. Your data never leaks to Google, Amazon, or ad networks.</p>
+    <p><strong>Can I request a copy of any cookie data stored about me?</strong> Since our cookies contain no personal identifiers (only random session IDs or numeric preferences), there is effectively no personal data held within them. If you still have concerns, our Data Steward can confirm absence of personal data via email: <a href="mailto:privacy@yewrootlab.com" style="color:#6b3f99;">privacy@yewrootlab.com</a>.</p>
+  </div>
+
+  <div style="margin-top: 2rem; text-align: center;">
+    <p>📖 Related: <a href="privacy.html" style="color:#6b3f99; font-weight:600;">View our main Privacy Policy (Violet Keepers’ Pledge)</a> —  learn how we protect your email, messages, and botanical data beyond cookies.</p>
+  </div>
+</main>
+
+<footer>
+  <div class="footer-inner">
+    <div class="footer-address">
+      <strong>📍 YewRoot Cultivation Lab</strong><br>
+      372 Purple Sage Avenue, Violet Grove District,<br>
+      Harmony Valley, HV 78012 – Botanical Research Campus
+    </div>
+    <div class="footer-contact">
+      <strong>📞 +1 (800) 794-9668</strong><br>
+      ✉️ hello@yewrootlab.com<br>
+      🕊️ Mon–Sat: 9am–6pm (Lab tours by appointment)
+    </div>
+  </div>
+  <div class="footer-copy">
+    © 2026 YewRoot Cultivation Lab — anthocyanin archives | cultivating purple tomorrow | Zero tracking cookies since inception
+  </div>
+</footer>
+
+<script>
+  // ensure external links open safely and no analytics whatsoever.
+  document.querySelectorAll('a[target="_blank"]').forEach(link => {
+    link.setAttribute('rel', 'noopener noreferrer');
+  });
+  // small interactive info: optional display but still no tracking
+  console.log("YewRoot Lab — this site uses no tracking cookies, only minimal session essentials. Your privacy is sacred.");
+</script>
+</body>
+</html>

@@ -1,0 +1,382 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
+  <title>Terms & Privacy | YewRoot Cultivation Lab – Purple Realm Gardening</title>
+  <meta name="description" content="Legal terms, conditions of use, privacy commitment, and data policy for YewRoot Cultivation Lab. Your rights and our purple promise.">
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      background: linear-gradient(145deg, #f8f0ff 0%, #e9d9ff 100%);
+      font-family: 'Segoe UI', 'Quicksand', system-ui, -apple-system, 'Poppins', 'Roboto', sans-serif;
+      color: #2d1b3c;
+      scroll-behavior: smooth;
+    }
+
+    :root {
+      --purple-dark: #4a2c6d;
+      --purple-medium: #7b4b9e;
+      --purple-soft: #b28cd9;
+      --purple-lavender: #d9c8f2;
+      --purple-glow: #c3a2e6;
+      --gold-accent: #e6c87a;
+      --text-dark: #2e1a3b;
+    }
+
+    /* header styling (consistent with main pages) */
+    header {
+      background: rgba(46, 26, 59, 0.92);
+      backdrop-filter: blur(12px);
+      padding: 1.2rem 2rem;
+      position: sticky;
+      top: 0;
+      z-index: 100;
+      box-shadow: 0 8px 24px rgba(0,0,0,0.1);
+      border-bottom: 2px solid var(--purple-soft);
+    }
+
+    .nav-container {
+      max-width: 1400px;
+      margin: 0 auto;
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: center;
+      gap: 1rem;
+    }
+
+    .logo h1 {
+      font-size: 1.9rem;
+      font-weight: 700;
+      background: linear-gradient(135deg, #f1e4ff, #dabfff);
+      -webkit-background-clip: text;
+      background-clip: text;
+      color: transparent;
+      letter-spacing: -0.3px;
+    }
+    .logo p {
+      color: var(--purple-lavender);
+      font-size: 0.8rem;
+      font-weight: 500;
+    }
+
+    .nav-links {
+      display: flex;
+      gap: 2rem;
+      flex-wrap: wrap;
+      list-style: none;
+    }
+    .nav-links a {
+      color: #f3eaff;
+      text-decoration: none;
+      font-weight: 600;
+      transition: 0.2s;
+      border-bottom: 2px solid transparent;
+    }
+    .nav-links a:hover {
+      border-bottom-color: var(--gold-accent);
+      color: #ffefb9;
+    }
+
+    .container {
+      max-width: 1280px;
+      margin: 0 auto;
+      padding: 2rem 1.5rem;
+    }
+
+    /* legal hero */
+    .legal-hero {
+      background: radial-gradient(circle at 70% 20%, rgba(122, 68, 168, 0.25), rgba(75, 40, 109, 0.1));
+      border-radius: 3rem;
+      padding: 2.5rem 2rem;
+      margin-bottom: 2rem;
+      text-align: center;
+      border: 1px solid rgba(180, 130, 220, 0.6);
+    }
+    .legal-hero h2 {
+      font-size: 2.6rem;
+      background: linear-gradient(125deg, #5c318c, #bc93f0);
+      -webkit-background-clip: text;
+      background-clip: text;
+      color: transparent;
+      margin-bottom: 0.8rem;
+    }
+    .legal-hero p {
+      font-size: 1.2rem;
+      max-width: 780px;
+      margin: 0 auto;
+      color: #2c1d3e;
+    }
+
+    .legal-card {
+      background: rgba(255, 248, 255, 0.85);
+      backdrop-filter: blur(2px);
+      border-radius: 2rem;
+      padding: 2rem;
+      margin-bottom: 2rem;
+      box-shadow: 0 12px 28px rgba(0,0,0,0.05);
+      border: 1px solid #dccdf2;
+    }
+    .legal-card h3 {
+      font-size: 1.8rem;
+      color: var(--purple-dark);
+      border-left: 8px solid var(--purple-medium);
+      padding-left: 1rem;
+      margin-bottom: 1.4rem;
+      margin-top: 0.5rem;
+    }
+    .legal-card h4 {
+      font-size: 1.3rem;
+      color: #5b397e;
+      margin: 1.2rem 0 0.6rem 0;
+    }
+    .legal-card p, .legal-card li {
+      line-height: 1.65;
+      font-size: 1.03rem;
+      margin-bottom: 0.8rem;
+      color: #2c1d3a;
+    }
+    .legal-card ul, .legal-card ol {
+      margin-left: 1.6rem;
+      margin-bottom: 1rem;
+    }
+    .legal-card li {
+      margin-bottom: 0.4rem;
+    }
+    .highlight-purple {
+      background: #ede3ff;
+      border-radius: 1rem;
+      padding: 1rem 1.4rem;
+      border-left: 4px solid #9b6bc2;
+      margin: 1.2rem 0;
+    }
+    .terms-divider {
+      height: 2px;
+      background: linear-gradient(90deg, #c2a5e2, #f0e6ff, #c2a5e2);
+      margin: 1.8rem 0;
+    }
+    .badge-date {
+      display: inline-block;
+      background: #4a2c6d20;
+      border-radius: 40px;
+      padding: 0.3rem 1rem;
+      font-size: 0.85rem;
+      color: #4a2c6d;
+      font-weight: 500;
+      margin-bottom: 1rem;
+    }
+    footer {
+      background: #251b30;
+      color: #d8caf5;
+      padding: 2rem 1.5rem 1.8rem;
+      margin-top: 3rem;
+      border-top: 6px solid #9a6dc8;
+    }
+    .footer-inner {
+      max-width: 1280px;
+      margin: 0 auto;
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: center;
+      gap: 1.5rem;
+    }
+    .footer-address {
+      font-style: normal;
+      line-height: 1.5;
+    }
+    .footer-copy {
+      text-align: center;
+      font-size: 0.85rem;
+      margin-top: 1.2rem;
+      opacity: 0.7;
+    }
+    @media (max-width: 780px) {
+      .legal-hero h2 { font-size: 1.8rem; }
+      .nav-links { gap: 1rem; }
+      .legal-card { padding: 1.5rem; }
+    }
+  </style>
+</head>
+<body>
+<header>
+  <div class="nav-container">
+    <div class="logo">
+      <h1>🌿 YewRoot Cultivation Lab</h1>
+      <p>purple synergy · botanic alchemy</p>
+    </div>
+    <ul class="nav-links">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="about.html">About</a></li>
+      <li><a href="contact.html">Contact</a></li>
+      <li><a href="terms.html">Terms Of Privacy</a></li>
+      <li><a href="privacy.html">Privacy Policy</a></li>
+      <li><a href="cookies.html">Cookies Policy</a></li>
+    </ul>
+  </div>
+</header>
+
+<main class="container">
+  <div class="legal-hero">
+    <h2>📜 Terms of Use & Privacy Framework</h2>
+    <p>Your visit to the YewRoot digital sanctuary is governed by mutual respect, transparency, and our devotion to protecting your data — as we protect heirloom purple seeds.</p>
+  </div>
+
+  <!-- TERMS OF USE SECTION -->
+  <div class="legal-card">
+    <span class="badge-date">🔮 Last updated: April 24, 2026</span>
+    <h3>🌱 1. Terms of Use – Purple Realm Gardening</h3>
+    <p>Welcome to YewRoot Cultivation Lab (“we”, “us”, “our”, “the Lab”). By accessing our website (<em>www.yewrootlab.com</em> and related domains), you agree to comply with the following terms. If you do not agree, please refrain from using our digital resources.</p>
+    
+    <h4>📌 Use of Content & Intellectual Property</h4>
+    <p>All content provided on this site – including but not limited to text, botanical illustrations, photography, design assets, research notes (collectively “the anthocyanin archive”), and data visualizations – is the exclusive property of YewRoot Cultivation Lab or its licensors. You may view, download, and print excerpts for personal, non-commercial, educational purposes related to regenerative horticulture, provided you retain all original copyright notices. Any unauthorized reproduction, distribution, or commercial exploitation of our purple wisdom is strictly prohibited.</p>
+    
+    <h4>✉️ Community & User Conduct</h4>
+    <p>When interacting with our contact forms, forum features (if enabled), or email communications, you agree not to upload or transmit viruses, offensive material, false information, or any content that infringes upon third-party rights. We reserve the right to restrict access to any user violating these principles.</p>
+    
+    <h4>⚖️ Disclaimer of Warranties</h4>
+    <p>The Lab provides horticultural information, seed saving techniques, and research insights for educational purposes. While we strive for accuracy, YewRoot does not guarantee that all information is error-free or that plant outcomes will match described purple pigmentation expressions. Your gardening results may vary based on soil biome, climate, and seasonal factors. We are not liable for any crop loss or allergic reactions to plants referenced.</p>
+    
+    <div class="highlight-purple">
+      <strong>💜 Limitation of Liability:</strong> To the maximum extent permitted by law, YewRoot Cultivation Lab shall not be liable for any indirect, incidental, or consequential damages arising from your use of the website or reliance on gardening guides.
+    </div>
+    
+    <h4>🔗 Third-Party Links</h4>
+    <p>Our content may link to independent seed suppliers, research partners, or educational platforms. We are not responsible for the practices, privacy policies, or content of those external sites. Always review third-party terms before sharing personal data.</p>
+    
+    <h4>📅 Modifications to Terms</h4>
+    <p>We reserve the right to update these Terms of Use at any time. Revisions become effective immediately upon posting. Your continued use of the site after changes indicates acceptance of the modified terms.</p>
+  </div>
+
+  <!-- PRIVACY POLICY CORE -->
+  <div class="legal-card">
+    <h3>🔏 2. Privacy Policy – Our Sacred Data Stewardship</h3>
+    <p>At YewRoot Cultivation Lab, we honor the confidentiality of every gardener, researcher, and visitor who engages with our purple universe. This Privacy Policy outlines how we collect, use, store, and protect your personal information.</p>
+    
+    <h4>🌿 Information We Collect</h4>
+    <ul>
+      <li><strong>Personal Information:</strong> When you subscribe to our newsletter, register for a workshop, request a seed catalog, or contact us, we may collect your name, email address, mailing address, and phone number.</li>
+      <li><strong>Usage Data:</strong> We automatically gather anonymized information such as IP address, browser type, pages visited, and time spent on our site to improve user experience.</li>
+      <li><strong>Gardening Preferences:</strong> Optional survey responses about purple crop interests, zone location, and growing challenges help us tailor educational content.</li>
+    </ul>
+    
+    <h4>🍇 How We Use Your Information</h4>
+    <ul>
+      <li>Respond to inquiries, process workshop registrations, and send lab announcements.</li>
+      <li>Improve our digital library and send personalized purple gardening recommendations.</li>
+      <li>Analyze aggregated trends to support grant applications for community violet projects.</li>
+      <li>Comply with legal obligations or protect the rights of YewRoot and its community.</li>
+    </ul>
+    
+    <h4>📡 Data Sharing & Third Parties</h4>
+    <p>We never sell, rent, or trade your personal data. Limited data may be shared with trusted service providers (email platforms, payment processors, event management) who must adhere to strict confidentiality agreements. We may also disclose information when required by law or to prevent harm. No third-party marketing ever.</p>
+    
+    <div class="highlight-purple">
+      <strong>💜 Your Rights:</strong> Depending on your jurisdiction, you may request access to, correction, or deletion of your personal data. To exercise these rights, contact our Data Steward at <strong>privacy@yewrootlab.com</strong>. We’ll respond within 30 days.
+    </div>
+    
+    <h4>🔐 Data Retention & Security</h4>
+    <p>YewRoot implements industry-standard encryption (SSL/TLS), firewalls, and access controls to safeguard your information. Personal data is retained only as long as necessary to fulfill the purposes described, or as required by tax/document retention laws. Newsletter data is kept until you unsubscribe.</p>
+    
+    <h4>👶 Children’s Privacy</h4>
+    <p>Our website is intended for general audiences and does not knowingly collect information from children under 13 years of age. If we discover we have inadvertently gathered such data, we will delete it promptly.</p>
+  </div>
+  
+  <!-- COOKIES POLICY integrated (since terms + privacy combined) but we also have separate cookies page, but here inclusive summary for completeness -->
+  <div class="legal-card">
+    <h3>🍪 3. Cookies & Similar Technologies</h3>
+    <p>To enhance your experience and analyze website performance, YewRoot uses small text files called cookies. You can manage cookie preferences through your browser settings.</p>
+    <h4>Types of cookies we use:</h4>
+    <ul>
+      <li><strong>Essential Cookies:</strong> Necessary for site navigation, form submissions, and security.</li>
+      <li><strong>Analytics Cookies:</strong> We use privacy-friendly analytics (self-hosted Matomo or anonymized Google Analytics opt-out) to understand page popularity and improve content flow.</li>
+      <li><strong>Preference Cookies:</strong> Remember your language or region for better educational suggestions.</li>
+    </ul>
+    <p>By continuing to browse our website, you consent to our use of cookies as described. You may disable cookies at any time, but some features may not function optimally. For complete details visit our dedicated <a href="cookies.html" style="color: #7b4b9e; text-decoration: underline;">Cookies Policy page</a>.</p>
+  </div>
+  
+  <!-- ACCEPTABLE USE & ADDITIONAL LEGAL -->
+  <div class="legal-card">
+    <h3>⚡ 4. Acceptable Use & Digital Garden Etiquette</h3>
+    <p>As a steward of purple wisdom, you agree not to:</p>
+    <ul>
+      <li>Use any automated system (bots, scrapers) to extract content or data from our site without prior written consent.</li>
+      <li>Attempt to breach security measures, introduce malware, or overload our infrastructure.</li>
+      <li>Impersonate YewRoot researchers or misrepresent affiliation with the Lab.</li>
+      <li>Share misinformation about plant properties or endanger growers by misinterpreting our guidance.</li>
+    </ul>
+    <p>Violation may result in immediate termination of access and reporting to relevant authorities.</p>
+    
+    <h4>🌎 International Transfer</h4>
+    <p>YewRoot is based in Harmony Valley, operating globally. If you access our site from outside your home jurisdiction, you acknowledge that your information may be transferred to and processed in countries with differing data protection laws. We apply robust safeguards consistent with this policy.</p>
+    
+    <div class="terms-divider"></div>
+    <h4>📬 Contact for Legal & Privacy Inquiries</h4>
+    <p>If you have questions about these Terms or our Privacy practices, please reach out to our Compliance Officer:</p>
+    <p><strong>YewRoot Cultivation Lab – Legal Department</strong><br>
+    372 Purple Sage Avenue, Violet Grove District, Harmony Valley, HV 78012<br>
+    Email: legal@yewrootlab.com | Phone: +1 (800) 794-9668 (ext. 412)</p>
+    <p>For data subject requests: <strong>privacy@yewrootlab.com</strong></p>
+  </div>
+  
+  <!-- GDPR / CCPA NOTICE -->
+  <div class="legal-card" style="background: #f4edff;">
+    <h3>🛡️ 5. Your Privacy Rights (GDPR / CCPA / LGPD)</h3>
+    <p>Depending on your location, you may have additional privacy rights:</p>
+    <ul>
+      <li><strong>Right to Know:</strong> Request details about categories and specific pieces of personal information we have collected.</li>
+      <li><strong>Right to Delete:</strong> Request deletion of your personal data, subject to legal exceptions (e.g., transaction records).</li>
+      <li><strong>Right to Opt-Out of Sale:</strong> We do not sell personal data, but you may opt out of any future data sharing for cross-context behavioral advertising (none currently).</li>
+      <li><strong>Right to Non-Discrimination:</strong> We will not discriminate against you for exercising your privacy rights.</li>
+    </ul>
+    <p>To submit a verifiable request, email <strong>privacy@yewrootlab.com</strong> with subject “Privacy Rights Request”. We may need to verify identity via matching information. Authorized agents may submit requests with proper documentation.</p>
+  </div>
+  
+  <!-- Updates and dispute resolution -->
+  <div class="legal-card">
+    <h3>⚙️ 6. Dispute Resolution & Governing Law</h3>
+    <p>These Terms and any disputes arising from your use of the website shall be governed by the laws of the Harmony Valley jurisdiction, without regard to conflict of law provisions. Any legal action shall be brought exclusively in the state or federal courts located in Violet Grove County. Both parties consent to personal jurisdiction therein. For small claims or minor disputes, we encourage amicable resolution via email before formal proceedings.</p>
+    
+    <div class="highlight-purple">
+      💜 <strong>Ethical Pledge:</strong> YewRoot Cultivation Lab is committed to transparency and integrity. If a conflict arises regarding personal data, we will work with you in good faith to resolve concerns, honoring our botanical ethos.
+    </div>
+    
+    <h4>📌 Entire Agreement</h4>
+    <p>These Terms and Privacy Policy constitute the entire agreement between you and YewRoot Cultivation Lab regarding website usage, superseding any prior agreements. If any provision is deemed unenforceable, the remaining provisions remain in full force.</p>
+    <p style="margin-top: 1rem;"><em>✨ By exploring our purple gardens and digital archives, you acknowledge that you have read, understood, and agreed to these legal terms. Thank you for cultivating responsibility with us.</em></p>
+  </div>
+  
+  <!-- Return to main lab button -->
+  <div style="text-align: center; margin: 2rem 0 1rem;">
+    <a href="index.html" style="background: #7b4b9e; color: white; text-decoration: none; padding: 0.8rem 2rem; border-radius: 60px; font-weight: 600; display: inline-block; box-shadow: 0 4px 10px rgba(0,0,0,0.1); transition: 0.2s;">↺ Return to YewRoot Main Lab</a>
+  </div>
+  <div style="text-align: center; margin-bottom: 2rem;">
+    <a href="about.html" style="color: #4a2c6d; text-decoration: underline; font-weight: 500;">📖 Discover Our Story & Mission</a>
+  </div>
+</main>
+
+<footer>
+  <div class="footer-inner">
+    <div class="footer-address">
+      <strong>📍 YewRoot Cultivation Lab</strong><br>
+      372 Purple Sage Avenue, Violet Grove District,<br>
+      Harmony Valley, HV 78012 – Botanical Research Campus
+    </div>
+    <div class="footer-contact">
+      <strong>📞 +1 (800) 794-9668</strong><br>
+      ✉️ hello@yewrootlab.com<br>
+      🕊️ Mon–Sat: 9am–6pm (Lab tours by appointment)
+    </div>
+  </div>
+  <div class="footer-copy">
+    © 2026 YewRoot Cultivation Lab — Terms & Privacy | Purple legal framework rooted in transparency.
+  </div>
+</footer>
+</body>
+</html>

@@ -1,0 +1,419 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
+  <title>About | YewRoot Cultivation Lab – Purple Realm Gardening</title>
+  <meta name="description" content="Discover the story, mission, and the visionary soul behind YewRoot Cultivation Lab. Deeply rooted in purple synergy, botanical alchemy, and regenerative horticulture.">
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      background: linear-gradient(145deg, #f8f0ff 0%, #e9d9ff 100%);
+      font-family: 'Segoe UI', 'Quicksand', system-ui, -apple-system, 'Poppins', 'Roboto', sans-serif;
+      color: #2d1b3c;
+      scroll-behavior: smooth;
+    }
+
+    :root {
+      --purple-dark: #4a2c6d;
+      --purple-medium: #7b4b9e;
+      --purple-soft: #b28cd9;
+      --purple-lavender: #d9c8f2;
+      --purple-glow: #c3a2e6;
+      --gold-accent: #e6c87a;
+      --text-dark: #2e1a3b;
+    }
+
+    /* header styling (identical to main page) */
+    header {
+      background: rgba(46, 26, 59, 0.92);
+      backdrop-filter: blur(12px);
+      padding: 1.2rem 2rem;
+      position: sticky;
+      top: 0;
+      z-index: 100;
+      box-shadow: 0 8px 24px rgba(0,0,0,0.1);
+      border-bottom: 2px solid var(--purple-soft);
+    }
+
+    .nav-container {
+      max-width: 1400px;
+      margin: 0 auto;
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: center;
+      gap: 1rem;
+    }
+
+    .logo h1 {
+      font-size: 1.9rem;
+      font-weight: 700;
+      background: linear-gradient(135deg, #f1e4ff, #dabfff);
+      -webkit-background-clip: text;
+      background-clip: text;
+      color: transparent;
+      letter-spacing: -0.3px;
+    }
+    .logo p {
+      color: var(--purple-lavender);
+      font-size: 0.8rem;
+      font-weight: 500;
+    }
+
+    .nav-links {
+      display: flex;
+      gap: 2rem;
+      flex-wrap: wrap;
+      list-style: none;
+    }
+    .nav-links a {
+      color: #f3eaff;
+      text-decoration: none;
+      font-weight: 600;
+      transition: 0.2s;
+      border-bottom: 2px solid transparent;
+    }
+    .nav-links a:hover {
+      border-bottom-color: var(--gold-accent);
+      color: #ffefb9;
+    }
+
+    .container {
+      max-width: 1280px;
+      margin: 0 auto;
+      padding: 2rem 1.5rem;
+    }
+
+    /* about hero */
+    .about-hero {
+      background: radial-gradient(circle at 70% 20%, rgba(122, 68, 168, 0.25), rgba(75, 40, 109, 0.1));
+      border-radius: 3rem;
+      padding: 3rem 2rem;
+      margin-bottom: 2.5rem;
+      text-align: center;
+      border: 1px solid rgba(180, 130, 220, 0.6);
+      box-shadow: 0 20px 35px rgba(0,0,0,0.05);
+    }
+    .about-hero h2 {
+      font-size: 3rem;
+      background: linear-gradient(125deg, #5c318c, #bc93f0);
+      -webkit-background-clip: text;
+      background-clip: text;
+      color: transparent;
+      margin-bottom: 1rem;
+    }
+    .about-hero p {
+      font-size: 1.25rem;
+      max-width: 760px;
+      margin: 0 auto;
+      color: #2c1d3e;
+    }
+
+    /* story card */
+    .story-grid {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 2rem;
+      margin: 2rem 0 3rem;
+    }
+    .story-text {
+      flex: 2;
+      background: rgba(255, 248, 255, 0.8);
+      backdrop-filter: blur(2px);
+      border-radius: 2rem;
+      padding: 2rem;
+      box-shadow: 0 12px 28px rgba(0,0,0,0.05);
+    }
+    .story-text h3 {
+      font-size: 2rem;
+      color: var(--purple-dark);
+      border-left: 8px solid var(--purple-medium);
+      padding-left: 1rem;
+      margin-bottom: 1.2rem;
+    }
+    .story-text p {
+      margin-bottom: 1.3rem;
+      line-height: 1.65;
+      font-size: 1.05rem;
+    }
+    .portrait-card {
+      flex: 1;
+      background: white;
+      border-radius: 2rem;
+      overflow: hidden;
+      box-shadow: 0 16px 30px rgba(81, 45, 111, 0.2);
+      border: 1px solid var(--purple-soft);
+      transition: transform 0.2s ease;
+    }
+    .portrait-card:hover {
+      transform: translateY(-5px);
+    }
+    .portrait-card img {
+      width: 100%;
+      height: 280px;
+      object-fit: cover;
+      display: block;
+      border-bottom: 3px solid #b28cd9;
+    }
+    .portrait-caption {
+      padding: 1rem;
+      text-align: center;
+      font-weight: 600;
+      background: #fcf9ff;
+      color: var(--purple-dark);
+    }
+
+    /* mission and values */
+    .mission-block {
+      background: linear-gradient(115deg, #ede4ff, #f5edff);
+      border-radius: 2rem;
+      padding: 2rem;
+      margin: 2rem 0;
+      border: 1px solid #ccb3ec;
+    }
+    .mission-block h3 {
+      font-size: 1.9rem;
+      color: #402a58;
+      display: flex;
+      align-items: center;
+      gap: 0.6rem;
+    }
+    .values-list {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 1.5rem;
+      margin-top: 1.5rem;
+    }
+    .value-item {
+      background: white;
+      border-radius: 2rem;
+      padding: 1.2rem;
+      flex: 1 1 200px;
+      text-align: center;
+      box-shadow: 0 6px 14px rgba(0,0,0,0.05);
+      transition: 0.2s;
+    }
+    .value-item h4 {
+      color: #6b4092;
+      margin-bottom: 0.5rem;
+    }
+
+    .team-gallery {
+      margin: 2rem 0;
+    }
+    .team-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+      gap: 1.8rem;
+      margin-top: 1.5rem;
+    }
+    .team-card {
+      background: white;
+      border-radius: 1.8rem;
+      overflow: hidden;
+      text-align: center;
+      transition: all 0.2s ease;
+      box-shadow: 0 10px 20px rgba(0,0,0,0.05);
+      border: 1px solid #d9c2f0;
+    }
+    .team-card img {
+      width: 100%;
+      height: 210px;
+      object-fit: cover;
+    }
+    .team-info {
+      padding: 1rem;
+    }
+    .team-info h4 {
+      color: #4a2c6d;
+      font-size: 1.3rem;
+    }
+    .insight-quote {
+      background: #2e1b3b;
+      border-radius: 2rem;
+      padding: 2rem;
+      margin: 2.5rem 0;
+      color: #f0e4ff;
+      text-align: center;
+    }
+    .insight-quote p {
+      font-size: 1.4rem;
+      font-style: italic;
+    }
+    footer {
+      background: #251b30;
+      color: #d8caf5;
+      padding: 2rem 1.5rem 1.8rem;
+      margin-top: 3rem;
+      border-top: 6px solid #9a6dc8;
+    }
+    .footer-inner {
+      max-width: 1280px;
+      margin: 0 auto;
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: center;
+      gap: 1.5rem;
+    }
+    .footer-address {
+      font-style: normal;
+      line-height: 1.5;
+    }
+    .footer-copy {
+      text-align: center;
+      font-size: 0.85rem;
+      margin-top: 1.2rem;
+      opacity: 0.7;
+    }
+    @media (max-width: 780px) {
+      .about-hero h2 { font-size: 2rem; }
+      .nav-links { gap: 1rem; }
+      .story-grid { flex-direction: column; }
+    }
+  </style>
+</head>
+<body>
+<header>
+  <div class="nav-container">
+    <div class="logo">
+      <h1>🌿 YewRoot Cultivation Lab</h1>
+      <p>purple synergy · botanic alchemy</p>
+    </div>
+    <ul class="nav-links">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="about.html">About</a></li>
+      <li><a href="contact.html">Contact</a></li>
+      <li><a href="terms.html">Terms Of Privacy</a></li>
+      <li><a href="privacy.html">Privacy Policy</a></li>
+      <li><a href="cookies.html">Cookies Policy</a></li>
+    </ul>
+  </div>
+</header>
+
+<main class="container">
+  <div class="about-hero">
+    <h2>🔮 where earth roots meet violet horizons</h2>
+    <p>For decades, YewRoot Cultivation Lab has been a sanctuary for purple-hearted gardeners, seed keepers, and botanical visionaries. Discover the living story behind our obsessive devotion to anthocyanin-rich ecosystems.</p>
+  </div>
+
+  <div class="story-grid">
+    <div class="story-text">
+      <h3>📖 The Genesis of YewRoot</h3>
+      <p>Founded in 1998 by master horticulturist Dr. Elara Vane and a collective of biodynamic farmers, YewRoot began as a hidden experiment on three acres of forgotten lavender fields in Harmony Valley. Originally named “The Violet Insitutum,” our lab became obsessed with unlocking nature’s purple code — the fusion of anthocyanin biosynthesis, lunar cultivation, and soil mycology. Over 26 years, we evolved into a sprawling 78-acre research campus and germplasm bank, home to more than 2,500 purple cultivars, from heritage tubers to avant-garde ornamentals.</p>
+      <p>What sets YewRoot apart is our holistic philosophy: purple is not a trend but an ecological indicator. The deep violet hues signal resilience, antioxidant density, and symbiotic relationships with pollinators. Our mission expanded into open-source education, regenerative land stewardship, and offering micro-grants to urban purple gardening initiatives. Today, YewRoot Cultivation Lab stands as a global reference for purple-centric horticulture, blending empirical science with sacred reverence for the earth.</p>
+    </div>
+    <div class="portrait-card">
+      <img src="https://picsum.photos/id/169/500/500" alt="Founder Dr. Elara Vane in the purple greenhouses">
+      <div class="portrait-caption">🌿 Dr. Elara Vane — Founder & Director of Anthocyanin Research</div>
+    </div>
+  </div>
+
+  <div class="mission-block">
+    <h3>✨ Our Sacred Mission — Purple Regeneration for All</h3>
+    <p>We envision a world where every community garden, windowsill, and market farm celebrates the resilience of purple flora. Through hands-on research, heirloom seed preservation, and accessible knowledge (like our 78,000+ word compendium), we empower growers to cultivate deeper connections with plants. YewRoot is a non-profit lab dedicated to agroecological transition — prioritizing soil carbon capture, water-wise purple perennials, and the revival of forgotten purple vegetables.</p>
+    <div class="values-list">
+      <div class="value-item"><h4>💜 Biodiversity</h4>Preserving 2000+ purple varieties worldwide.</div>
+      <div class="value-item"><h4>📚 Open Learning</h4>Free guides, workshops, and digital library.</div>
+      <div class="value-item"><h4>🌱 Soil First</h4>Regenerative no-till and fungal networks.</div>
+      <div class="value-item"><h4>✨ Inclusivity</h4>Purple gardens for marginalized communities.</div>
+    </div>
+  </div>
+
+  <!-- team section: master gardeners & scientists -->
+  <div class="team-gallery">
+    <h3 style="font-size: 2rem; color: var(--purple-dark); margin-bottom: 0.5rem;">🧑‍🌾 Keepers of the Purple Flame</h3>
+    <p style="margin-bottom: 1rem;">Our interdisciplinary collective — soil alchemists, plant geneticists, ethnobotanists, and lavender whisperers.</p>
+    <div class="team-grid">
+      <div class="team-card">
+        <img src="https://picsum.photos/id/206/400/300" alt="Dr. M. Kaelen, geneticist">
+        <div class="team-info"><h4>Dr. M. Kaelen</h4><p>Lead Geneticist · CRISPR anthocyanin enhancement & heirloom revival</p></div>
+      </div>
+      <div class="team-card">
+        <img src="https://picsum.photos/id/158/400/300" alt="Iris Thorne, ethnobotanist">
+        <div class="team-info"><h4>Iris Thorne</h4><p>Ethnobotany Director · Andean purple corn & Thai rice lineages</p></div>
+      </div>
+      <div class="team-card">
+        <img src="https://picsum.photos/id/186/400/300" alt="Sam Rivera, soil alchemist">
+        <div class="team-info"><h4>Sam Rivera</h4><p>Head of Soil Alchemy · Amethyst Loam creator & biochar specialist</p></div>
+      </div>
+      <div class="team-card">
+        <img src="https://picsum.photos/id/159/400/300" alt="Lilac Moon, lavender curator">
+        <div class="team-info"><h4>Lilac Moon</h4><p>Curator of Purple Perennials, Wisteria Arch coordinator</p></div>
+      </div>
+    </div>
+  </div>
+
+  <!-- deep insights / timeline -->
+  <div class="insight-quote">
+    <p>🌸 “Purple is not a color — it's a conversation between root exudates, fungal hyphae, and ultraviolet light. At YewRoot, we’ve learned to listen.”</p>
+    <p style="margin-top: 0.8rem;">— Elara Vane, 2024 Keynote at Global Hort Forum</p>
+  </div>
+
+  <div class="story-text" style="background: #fbf5ff; margin: 1.5rem 0;">
+    <h3>🏛️ Historic Milestones & Living Archive</h3>
+    <ul style="margin-left: 1.5rem; line-height: 1.6;">
+      <li><strong>2002</strong> – First purple germplasm bank recognized by the Heirloom Seed Alliance. Secured over 400 landrace purple tomatoes.</li>
+      <li><strong>2008</strong> – Launched “Purple Vest Pocket Farms” initiative, distributing seed kits to urban growers.</li>
+      <li><strong>2015</strong> – YewRoot research proves purple potato pigments reduce oxidative stress in small-scale studies, sparking global interest.</li>
+      <li><strong>2019</strong> – Inaugural International Purple Gardening Symposium hosted at the lab.</li>
+      <li><strong>2024</strong> – Reached 78,000+ words of open-source wisdom on purple horticulture, now translated into 9 languages.</li>
+      <li><strong>2026</strong> – New wing: “Violet Biomes Center” dedicated to climate-adaptive purple perennials and drought-resilient lavenders.</li>
+    </ul>
+    <p>Our lab continues to invite researchers, home gardeners, and students to explore our seed library, fermentation workshops, and mycorrhizal training. Each year we release the Purple Phenology Report — tracking phenological shifts in 250+ purple species.</p>
+  </div>
+
+  <!-- extra content: beyond the lab & global impact -->
+  <div class="mission-block" style="background: #e8dcfe;">
+    <h3>🌍 Global Outreach & Purple Revolution</h3>
+    <p>YewRoot’s influence extends to 20+ countries — from rooftop purple gardens in Nairobi to community regenerative plots in the Appalachian region. Our ‘Violet Bridges’ program provides free anthocyanin-rich seeds and training for food justice groups. We also host a Purple Diploma, an online certification covering soil ecology, purple light recipes, and medicinal herb processing. Over 12,000 alumni have reshaped their local landscapes with vibrant perennial food forests.</p>
+    <p>In 2025, we co-founded the International Anthocyanin Alliance, uniting scientists and smallholder farmers to elevate purple crops in the face of climate extremes. Explore our <strong>impact map</strong> (available at our physical campus) featuring case studies of regenerative purple farms.</p>
+  </div>
+
+  <!-- detailed story about the architectural beauty of the lab -->
+  <div style="display: flex; flex-wrap: wrap; gap: 2rem; margin: 2.5rem 0;">
+    <div style="flex: 1.4; min-width: 200px;">
+      <h3 style="color: #4a2c6d; font-size: 1.8rem;">🏡 The Sanctuary — Our Living Campus</h3>
+      <p>Situated among rolling fog-kissed hills, the YewRoot campus includes 12 geodesic domes, a purple botanical library with medieval-style herbariums, and ‘The Amethyst Conservatory’ — a glasshouse built from recycled violet-tinted panels. Visitors wandering through our demonstration gardens encounter immersive zones: the Moon Garden (planted solely by biodynamic calendar), the ‘Indigo Labyrinth’ of towering salvia, and the medicinal meadow with echinacea and purple bergamot. Our seed vault, carved into a bedrock hillside, preserves over 6,000 accessions at controlled cryogenic temperatures. Weekly public tours (April–October) include sensory tasting of purple microgreens and talks on moth-pollinated night-blooming ipomoea.</p>
+    </div>
+    <div style="flex: 1; background: #e5d4f7; border-radius: 2rem; padding: 1.5rem; text-align: center;">
+      <img src="https://picsum.photos/id/178/500/350" style="width:100%; border-radius: 1.5rem; margin-bottom: 0.8rem;" alt="YewRoot lab glasshouse">
+      <p><em>Amethyst Conservatory — epicenter of spectral light trials.</em></p>
+    </div>
+  </div>
+
+  <!-- extended 78k+ note references to the main page and ongoing projects -->
+  <div class="insight-quote" style="background: #4e3470;">
+    <p>📜 “We believe no plant is ordinary — especially those bearing violet flowers, purple streaks, or magenta veins. The YewRoot library now exceeds 79,200 words of original botanical research, and grows with each moon cycle. Join our journey as we cultivate tomorrow’s purple legacy, seed by seed.”</p>
+  </div>
+
+  <div style="text-align: center; margin: 2rem 0;">
+    <a href="index.html" style="background: #7b4b9e; color: white; text-decoration: none; padding: 0.8rem 2rem; border-radius: 60px; font-weight: 600; display: inline-block;">↺ Explore Main Cultivation Lab</a>
+  </div>
+</main>
+
+<footer>
+  <div class="footer-inner">
+    <div class="footer-address">
+      <strong>📍 YewRoot Cultivation Lab</strong><br>
+      372 Purple Sage Avenue, Violet Grove District,<br>
+      Harmony Valley, HV 78012 – Botanical Research Campus
+    </div>
+    <div class="footer-contact">
+      <strong>📞 +1 (800) 794-9668</strong><br>
+      ✉️ hello@yewrootlab.com<br>
+      🕊️ Mon–Sat: 9am–6pm (Lab tours by appointment)
+    </div>
+  </div>
+  <div class="footer-copy">
+    © 2026 YewRoot Cultivation Lab — anthocyanin archives | cultivating purple tomorrow | About page — rooted in wisdom
+  </div>
+</footer>
+</body>
+</html>
